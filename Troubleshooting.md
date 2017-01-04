@@ -1,0 +1,1 @@
+Right click (CTRL-click for mac) on the close button to open Developer Tools.
