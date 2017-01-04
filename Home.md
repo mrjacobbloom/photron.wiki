@@ -1,3 +1,6 @@
+## Installing
+This project has a kind of screwy git history, and the branch `master` is abandoned. Make sure you're in the `develop` branch or nothing will work.
+
 ## Running locally
 `node index.js`
 
