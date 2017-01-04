@@ -9,7 +9,7 @@ If you're modifying the code for the player, you'll probs want to run `npm insta
 `npm package` should generate new versions of the apps. If that doesn't work, figure out how to run package.js
 
 ### macOS Issue
-Initially, the macOS package won't work. You'll want to resolve all symbolic links in `/electron-cache/photron-darwin-x64/photron.app/Contents/Frameworks`. This means replacing `/Electron Framework.framework/Electron Framework` with `/Electron Framework.framework/versions/A/Electron Framework`. I do this in 2 commits to make sure git doesn't confuse files with the same names:
+Initially, the macOS package won't work. You'll want to resolve all symbolic links in `/electron-cache/photron-darwin-x64/photron.app/Contents/Frameworks`. This means replacing `/Electron Framework.framework/Electron Framework` with `/Electron Framework.framework/versions/A/Electron Framework`, and so on with the other files in that directory, and the other frameworks. I do this in 2 commits to make sure git doesn't confuse files with the same names:
 
 1. Delete the aliases
 2. Move the files
