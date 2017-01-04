@@ -1,7 +1,7 @@
 Welcome to the photron wiki!
 
 ## Building a new version of the packaged apps
-If you're modifying the code for the player, you'll probs want to run `npm install` on /player. It could take more than one computer to generate the packaged apps, so it'll be easier to get your changes working in /player and then manually copy them over into each app package in /electron-cache.
+If you're modifying the code for the player, you'll probs want to run `npm install` on `/player`. It could take more than one computer to generate the packaged apps, so it'll be easier to get your changes working in `/player` and then manually copy them over into each app package in `/electron-cache`.
 
 `npm package` should generate new versions of the apps. If that doesn't work, figure out how to run package.js
 
