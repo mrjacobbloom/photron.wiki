@@ -23,3 +23,6 @@ Initially, the macOS package won't work. You'll want to resolve all symbolic lin
 
 1. Delete the aliases
 2. Move the files
+
+## Publishing
+`git push heroku develop:master` (no-one should have to do this but me, I'm just putting it here in case I forget it)
